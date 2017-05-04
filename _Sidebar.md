@@ -1,6 +1,6 @@
 # FGA Fighter Wiki!
 
-* **1. [[Página Inicial]]**
+* **1. [Página Inicial](https://github.com/DS-FGAFighter/FGAFighter/wiki)**
 * **2. [[Game Design Document]]**
 * **3. [[Metodologia]]**
 * **4. [[Cronograma]]**
